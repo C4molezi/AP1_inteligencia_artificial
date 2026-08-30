@@ -33,7 +33,16 @@ class ZigZagAgent:
             direction *= -1
 
     def _move_to(self, destination: Tuple[int, int]) -> None:
-        """Navega célula por célula ortogonalmente até o destino."""
+        """Navega célula por célula ortogonalmente até o destino.
+
+        Este agente simples (Problema 1) não faz desvio de obstáculos nem
+        planejamento de rota — ele assume um caminho reto em linha/coluna,
+        como especificado para a varredura em zigue-zague. Caso um movimento
+        seja recusado pelo ambiente (célula inválida, obstáculo ou limite de
+        passos/bateria atingido), a navegação para nesse eixo em vez de
+        insistir indefinidamente no mesmo passo, o que evitaria travar o
+        agente em loop infinito.
+        """
         r_curr, c_curr = self.current_pos
         r_dest, c_dest = destination
 
@@ -44,6 +53,8 @@ class ZigZagAgent:
             if self.env.move_agent(self.current_pos, next_pos):
                 self.current_pos = next_pos
                 r_curr = next_r
+            else:
+                break  # movimento bloqueado: evita loop infinito neste eixo
 
         # Ajusta a coluna (Esquerda / Direita)
         while c_curr != c_dest:
@@ -52,5 +63,7 @@ class ZigZagAgent:
             if self.env.move_agent(self.current_pos, next_pos):
                 self.current_pos = next_pos
                 c_curr = next_c
+            else:
+                break  # movimento bloqueado: evita loop infinito neste eixo
 
     
