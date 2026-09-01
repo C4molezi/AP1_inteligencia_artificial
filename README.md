@@ -4,7 +4,7 @@ Simulador incremental do mundo do aspirador de pó (Russell & Norvig, 2013), des
 Atividade Prática 1 da disciplina, sob orientação do Prof. Guilherme Schardong.
 
 - **Autor:** Gabriel — matrícula 202513215
-- **Colega de dupla:** _[nome e matrícula a preencher]_
+- **Colega de dupla:** Gabriel Rosa 202513331
 - **Instituição:** UFSM — Campus Cachoeira do Sul
 
 ## Requisitos
