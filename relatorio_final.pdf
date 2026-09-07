@@ -1,0 +1,385 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 4
+/Kids [ 4 0 R 11 0 R 13 0 R 15 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+/Outlines 17 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 8544
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 62.69291 774.7008 cm
+q
+.266667 .266667 .266667 rg
+BT 1 0 0 1 0 3 Tm /F1 10 Tf 13 TL 85.99988 0 Td (Universidade Federal de Santa Maria \227 Campus Cachoeira do Sul) Tj T* -85.99988 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 770.7008 cm
+Q
+q
+1 0 0 1 62.69291 752.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 15 Tf 18 TL 25.29738 0 Td (Atividade Pr\341tica 1 \227 Agentes Inteligentes e seu Ambiente) Tj T* -25.29738 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 736.7008 cm
+q
+BT 1 0 0 1 0 3 Tm 90.16488 0 Td 13 TL /F1 10 Tf .266667 .266667 .266667 rg (Simulador do mundo do aspirador de p\363 \(Russell & Norvig, 2013\)) Tj T* -90.16488 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 726.7008 cm
+Q
+q
+1 0 0 1 62.69291 724.9008 cm
+q
+.8 w
+1 J
+.6 .6 .6 RG
+n 0 0 m 469.8898 0 l S
+Q
+Q
+q
+1 0 0 1 62.69291 715.9008 cm
+Q
+q
+1 0 0 1 62.69291 643.9008 cm
+q
+0 0 0 rg
+BT /F2 9.5 Tf 12 TL ET
+BT 1 0 0 1 6 59.5 Tm (Autor) Tj T* ET
+BT /F1 9.5 Tf 12 TL ET
+BT 1 0 0 1 108.0472 59.5 Tm (Gabriel \227 matr\355cula 202513215) Tj T* ET
+BT /F2 9.5 Tf 12 TL ET
+BT 1 0 0 1 6 41.5 Tm (Colega de dupla) Tj T* ET
+BT /F1 9.5 Tf 12 TL ET
+BT 1 0 0 1 108.0472 41.5 Tm (Gabriel Vasconcelos \227 matr\355cula 202513331) Tj T* ET
+BT /F2 9.5 Tf 12 TL ET
+BT 1 0 0 1 6 23.5 Tm (Professor) Tj T* ET
+BT /F1 9.5 Tf 12 TL ET
+BT 1 0 0 1 108.0472 23.5 Tm (Guilherme Schardong \(guilherme.schardong@ufsm.br\)) Tj T* ET
+BT /F2 9.5 Tf 12 TL ET
+BT 1 0 0 1 6 5.5 Tm (Disciplina) Tj T* ET
+BT /F1 9.5 Tf 12 TL ET
+BT 1 0 0 1 108.0472 5.5 Tm (CSCDIA00017) Tj T* ET
+q
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 629.9008 cm
+Q
+q
+1 0 0 1 62.69291 598.9008 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 9.5 Tm /F2 12.5 Tf 22 TL (1. Arquitetura implementada) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 569.3008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.1 Tm /F1 9.5 Tf 12.8 TL .078251 Tw (O simulador foi organizado em m\363dulos com responsabilidades separadas, conforme sugerido no enunciado, e) Tj T* 0 Tw (cada etapa estende a implementa\347\343o da etapa anterior em vez de originar programas independentes:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 542.1008 cm
+BT /F1 12 Tf 14.4 TL ET
+0 0 0 rg
+BT 1 0 0 1 -8 11.2 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 68.69291 542.1008 cm
+q
+BT 1 0 0 1 0 14.5 Tm .226612 Tw 11.6 TL /F2 8.7 Tf 0 0 0 rg (parser.py) Tj /F1 8.7 Tf (: leitura e valida\347\343o do arquivo de configura\347\343o \(fornecido pelo professor\), produzindo uma estrutura ) Tj /F3 8.7 Tf (Config) Tj /F1 8.7 Tf  T* 0 Tw (com o mapa e os demais par\342metros.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 504.3008 cm
+BT /F1 12 Tf 14.4 TL ET
+0 0 0 rg
+BT 1 0 0 1 -8 22.8 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 68.69291 504.3008 cm
+q
+BT 1 0 0 1 0 26.1 Tm .175448 Tw 11.6 TL /F2 8.7 Tf 0 0 0 rg (environment.py) Tj /F1 8.7 Tf ( \() Tj /F3 8.7 Tf (Environment_) Tj /F1 8.7 Tf (\): dono do estado do mapa e respons\341vel por avaliar e aplicar as a\347\365es recebidas do) Tj T* 0 Tw .520729 Tw (agente \() Tj /F3 8.7 Tf (move_agent) Tj /F1 8.7 Tf (, ) Tj /F3 8.7 Tf (vacuum) Tj /F1 8.7 Tf (, ) Tj /F3 8.7 Tf (recharge) Tj /F1 8.7 Tf (\), incluindo as regras de bateria, limites do mapa, obst\341culos e o gatilho de) Tj T* 0 Tw (sujeira estoc\341stica.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 478.1008 cm
+BT /F1 12 Tf 14.4 TL ET
+0 0 0 rg
+BT 1 0 0 1 -8 11.2 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 68.69291 478.1008 cm
+q
+BT 1 0 0 1 0 14.5 Tm .493866 Tw 11.6 TL /F2 8.7 Tf 0 0 0 rg (metrics_tracker.py) Tj /F1 8.7 Tf ( \() Tj /F3 8.7 Tf (MetricsTracker) Tj /F1 8.7 Tf (\): medida de desempenho: contadores de movimentos, aspira\347\365es e recargas,) Tj T* 0 Tw (al\351m do relat\363rio final exigido pela especifica\347\343o.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 451.9008 cm
+BT /F1 12 Tf 14.4 TL ET
+0 0 0 rg
+BT 1 0 0 1 -8 11.2 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 68.69291 451.9008 cm
+q
+BT 1 0 0 1 0 14.5 Tm 2.032897 Tw 11.6 TL /F2 8.7 Tf 0 0 0 rg (zig_zag_agent.py) Tj /F1 8.7 Tf ( \() Tj /F3 8.7 Tf (ZigZagAgent) Tj /F1 8.7 Tf (\): agente do Problema 1 \227 varredura fixa em zigue-zague, sem sensores nem) Tj T* 0 Tw (bateria.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 425.7008 cm
+BT /F1 12 Tf 14.4 TL ET
+0 0 0 rg
+BT 1 0 0 1 -8 11.2 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 68.69291 425.7008 cm
+q
+BT 1 0 0 1 0 14.5 Tm 4.053955 Tw 11.6 TL /F2 8.7 Tf 0 0 0 rg (sensor_agent.py) Tj /F1 8.7 Tf ( \() Tj /F3 8.7 Tf (SensorAgent) Tj /F1 8.7 Tf (\): agente do Problema 2 \227 separa explicitamente as fases de ) Tj /F4 8.7 Tf (explora\347\343o) Tj /F1 8.7 Tf  T* 0 Tw (\(observa\347\343o via ) Tj /F3 8.7 Tf (SIGHT-RANGE) Tj /F1 8.7 Tf (\) e ) Tj /F4 8.7 Tf (limpeza) Tj /F1 8.7 Tf ( \(rota at\351 as sujeiras conhecidas\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 387.9008 cm
+BT /F1 12 Tf 14.4 TL ET
+0 0 0 rg
+BT 1 0 0 1 -8 22.8 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 68.69291 387.9008 cm
+q
+BT 1 0 0 1 0 26.1 Tm 4.714342 Tw 11.6 TL /F2 8.7 Tf 0 0 0 rg (advanced_agent.py) Tj /F1 8.7 Tf ( \() Tj /F3 8.7 Tf (AdvancedAgent) Tj /F1 8.7 Tf (, estende ) Tj /F3 8.7 Tf (ZigZagAgent) Tj /F1 8.7 Tf (\): agente dos Problemas 3 e 4 \227 adiciona) Tj T* 0 Tw .148312 Tw (planejamento de rota por BFS \(contornando obst\341culos\), estimativa e gest\343o de bateria/recarga, e reavalia\347\343o cont\355nua) Tj T* 0 Tw (de sujeira din\342mica.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 332.7008 cm
+q
+BT 1 0 0 1 0 41.7 Tm .425366 Tw 12.8 TL /F1 9.5 Tf 0 0 0 rg (A CLI \() Tj /F3 9.5 Tf (main.py) Tj /F1 9.5 Tf (\) permite escolher explicitamente qual agente instanciar \() Tj /F3 9.5 Tf (zigzag) Tj /F1 9.5 Tf (, ) Tj /F3 9.5 Tf (sensor) Tj /F1 9.5 Tf ( ou ) Tj /F3 9.5 Tf (advanced) Tj /F1 9.5 Tf (\), ou) Tj T* 0 Tw .203984 Tw (deixar o programa inferir automaticamente \() Tj /F3 9.5 Tf (auto) Tj /F1 9.5 Tf (, padr\343o\) o agente mais simples compat\355vel com o arquivo de) Tj T* 0 Tw 2.035251 Tw (configura\347\343o, olhando para a presen\347a de ) Tj /F3 9.5 Tf (SIGHT-RANGE) Tj /F1 9.5 Tf (, custos de bateria, obst\341culos e par\342metros de) Tj T* 0 Tw (estocasticidade.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 226.3008 cm
+q
+BT 1 0 0 1 0 92.9 Tm -0.018931 Tw 12.8 TL /F1 9.5 Tf 0 0 0 rg (Durante a implementa\347\343o, algumas robustezes foram adicionadas ao ) Tj /F3 9.5 Tf (AdvancedAgent) Tj /F1 9.5 Tf ( para lidar corretamente) Tj T* 0 Tw .587927 Tw (com a combina\347\343o de bateria, obst\341culos e estocasticidade do Problema 4: \(i\) a fase de limpeza recalcula os) Tj T* 0 Tw .759515 Tw (alvos pendentes a cada itera\347\343o a partir da lista de sujeiras conhecidas, em vez de uma c\363pia est\341tica, para) Tj T* 0 Tw 1.959769 Tw (n\343o ignorar sujeira descoberta dinamicamente durante o pr\363prio trajeto de limpeza; \(ii\) alvos isolados por) Tj T* 0 Tw .332569 Tw (obst\341culos \(bols\365es inalcan\347\341veis\) s\343o identificados via BFS e descartados explicitamente, evitando tentativas) Tj T* 0 Tw .028545 Tw (repetidas de navega\347\343o/recarga em dire\347\343o a um destino imposs\355vel; e \(iii\) a bateria \351 reavaliada a cada passo) Tj T* 0 Tw .369427 Tw (do trajeto \(n\343o apenas no in\355cio da viagem\), permitindo que o agente interrompa um desvio de obst\341culo mais) Tj T* 0 Tw (longo do que o previsto, recarregue e retome o caminho original.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 195.3008 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 9.5 Tm /F2 12.5 Tf 22 TL (2. Estrat\351gias implementadas pelo agente) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 171.3008 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 7.5 Tm /F2 10.5 Tf 18 TL (2.1 Explora\347\343o \(Problemas 2, 3 e 4\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 91.50079 cm
+q
+BT 1 0 0 1 0 67.3 Tm .805868 Tw 12.8 TL /F1 9.5 Tf 0 0 0 rg (O agente percorre o mapa em varredura linha a linha \(zigue-zague\), mas s\363 se desloca fisicamente at\351 uma) Tj T* 0 Tw 2.216269 Tw (c\351lula quando ainda restam c\351lulas do mapa fora do campo de vis\343o \() Tj /F3 9.5 Tf (observed_cells) Tj /F1 9.5 Tf (\). Cada parada) Tj T* 0 Tw .743584 Tw (atualiza a percep\347\343o do agente em um raio ) Tj /F3 9.5 Tf (SIGHT-RANGE) Tj /F1 9.5 Tf ( ao seu redor, registrando toda sujeira encontrada) Tj T* 0 Tw 1.915251 Tw (em ) Tj /F3 9.5 Tf (dirty_cells_found) Tj /F1 9.5 Tf (. A partir do Problema 3, o deslocamento entre c\351lulas \351 feito por um caminho) Tj T* 0 Tw .431888 Tw (m\355nimo calculado via BFS \() Tj /F3 9.5 Tf (_find_path) Tj /F1 9.5 Tf (\), que contorna obst\341culos automaticamente; alvos inalcan\347\341veis s\343o) Tj T* 0 Tw (detectados antes da tentativa de navega\347\343o e simplesmente ignorados.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 67.50079 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 7.5 Tm /F2 10.5 Tf 18 TL (2.2 Limpeza \227 estrat\351gias comparadas) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/Contents 12 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 3726
+>>
+stream
+GauHN=c_;s&q801i6)2ICg3\3k^D_AS]iX^-^eku?nj>HY[t8\5_hjb-ciLKY=M9O/@fV.K2#^=8/@,+I!%+QZgm.UheCBgWtkO%Xhu-FXe(p?><Z9i_JWF.rd*OjRA"DMM46IUML6qZm25.CCocN0qZ7J%Su?:ICm?N6M%qG-Xq_Vp`S7]X3Ks7k'=fM0^>UreG>kWW^oa$'Ru00"ltdtSfBlU<P3*H)'1H-$P&JJn<f9YIZ7ORun*Gb0fj8]bal3tH)o9rXkJa=2I`YW_g$/f'aD^jB4,b7aOZCW7)9a+@))K=<>WUqTm6o?8VnkRebW^N9AVHZVU>o@a)^[HGpG^J0C%i_,\h(96@]8==/IK<ELe2GT%%@Q]CW9KaH*SHoCWL0BCY<ZQ8`ItJN'j,-nQ6R!+?W?A3@)(dj?rBobTXQ\nL]tLfQsfb2:UQr,]O_nGn0A1X:dWodXLl_Jar0`2K?F_nZ%]dc2LP)O&.NChA%PF2C9d'*J^M\L)6Z:I]g;3BjIAeca0-[;q]Tr)4.@>Yg8HS>UrYiHVR4F[1UrJN]O;l#IW&R0/.CkBN<@IrDtN%PB)qJW71<7<"3GUg5;)?3"oYB)29<a#X;X@M;XoV$N;-!)sm/*JkJ`BTq7AdaekGl>]8%EkH\QS"Qn.=+lr<LedI0F=.#8\"^f$7CrHNo@MDgu\i+lF5fR6l&'b[^EK\[Wa+'0/1=?Fnic&^dQPqG]!9l#j!!Ap8pg2+D/VeOn5#X6JmsT85k?5-^Za_%1Q?*,;/O+720N<LM!un>`O)'HW];j'YGbiY>>b8cV/$dp2"DRp48oS#C5Yj*l>_7`_YWLa!YL!LCU&uQh*2-7j!Z<L[6JGRXUhpRh:"]N/J7\eXXiR[`+e&rb6n6rXm%8*uhg3-)SK)Tf76DB>ICi1M3hg0NQWUXKZ_jY>M4Xg>9s9VY0nW=C#JR5uCs#HYlf;1UA#56/q,drHKVn&=YS>a1*ltZ0NOjB;8[:[$QE#']7A8$hOHRPc$6%QR,<1FtI(Nkk+l`ke?gtb]Sii/r;5L.33ehg_mC!2&Y?a*P3;Q$p@TuTXUd9E1AtU&!151E+UaY>qPS/S=ml?7c^4WU5$Q)a9=O1tHM3(T>(8M.n&iu0[j;1RcWX1Hh;'BL9n>eOWCs&d9Q,R'r3Ct)b8unZO?GL&o*&imEcc@Sc,k9qh#mi*8o1W%i*QD1I?8Rp&K/Q6r_EVO+p/srjm(f9?dheS!C(^o.4B[cAOMHskPAV]"+.5P\[e9mG_iaYu<4XJ"<?--h:8O!-=]oQTXHSM7R8%B@QOsbf!oOE[BRgTM"1WaPI_[Nj45p^"!!Wb/2dubsQQ]I]4d,WV&ssre[qm]h]L4&C#.XqGG).oW%j?U&$Q;Lik[T=7^.A+Qd(LSCOt%nR<Uh@]","u-W/5m6(0p<#V-fLTmK?JmMioEjRd;3`O(;UeO/^4+aaV#K0sV'qSOjAQg/J[YPbE#?h</<p6\Psb]?qC`Q[>^6nPSAj\kU.5;Aq^VX=gPC8/2n]o(bfT-o7]tdIs.HLV=EP!=qurqY$7_Q>_5d?S+Lt^OJ+$#&RALE)=d_KoYl5!"+pnOE2La</Le]9F/t:#g1mg_L$?(/HFeGo#+0@.r`0ULm:YG7/X<hj;*Hf7l%kUaoXeFAC\mpqhheh$3h.fpG]k$H%3;N\@m;H[0hOIOP?XLA1'C#^\B#$FqB'-;L6F(XKfA>=_)DT))`2>\Z#?9-TVMA"5"N1A?ckJ54<CgZ[>m2IX%5W68%P.,6\>3&BAnq"WZ](Qf*Sbp:`LJ_2k+)!0h!o.'@1:FVUQo(:tB*Mh"K@'NkPm>SW?`TS9F=0U&n(carQiX#a+9Kf]6bPPLmo3+lZ1V#pRN+[#6a0#*W]8NA#chPl;890h$3&m"al/-$i"HYsO)+XnJt@0kao.HC1`eG-rHk'hGi?eMdZ>cSPEl:,#"K_h4%Au`FjVimC2&+KFHf`(UNJa2MsqDgUGfMh?,71Sk^<Gl$Gr6"R,4Ek,%S1Ln(;QVWBJK:9l%HWQ""pro"j8P:t5Pb#-7]4=85iF4!+_#,5;FY+h)*eGETb#$Fa7YRth4>\YLE=\*)%S[0%LZZF_gIfDj-!u956@=kJC)M<<@j,h<u5H%K]/M;V*;EkpIjuZgCElO4flmK1`Ea/9hH!)IC1I7$B:.=B@6BJiJ8H=6J'(4Ic-hU\Js,h8!-Z'Bi=?2Udj"%%P4,5nQKUA4CVIE,q9;*CRA^=)sdKSGS6"k)p:&6o6^H#.Mqou9M@etE?&Sc,`-Y4@@TW7#k)uh>FL4oZ5M(l;=3Oj>;*R@>#e'SPpClA;kd-H?\jr(ETHNl(.BP?EW#0a6cca7WO&l-iTGDLXd4e,mqsMCSF.<8!G.U(`*@d#KeY%p+3MSFN*<#uAX`jkUs"-EY[FU?>J_4S`]a8#P4W=_^d)M/=K$;9(hA^,RRLP-Q7h#X2b!CiVu^DnI+&-8(pXfWW3ndLKsl0+M;Yb.L.glhj:E;s$o74TYt`f\2R:LKnRgAog!4-5B*T1rHZWA;fAkpshdJc]fF-)TTT^!SlB!8$,iZFJ([$Gk]Z@DGE%j!P:7U$2/3AC#qO+%,ieTlc[P]1Q@UdZ[CW`B*H\T^mU*#ucZCcE&b6,j"#Of23bs_"/PPr/X%$0A$/G94%LF.NN2h!s*YTf/-Z/`Unmp9D\hjo,W#;<tn`ZEW[4a_1/?JC6\K,O8kJ.7,34EUbqs1n],\cFee?iWuK+L)MSj"OFooah!r:?#GS&84Q0LORlMHn2Wg7h,2'B)&i6&^n@cjTss;?-CVP@(Z-:A,/k6`O`-tJ#ItI3E4@j'uIm!0GjSA-e*N"M&`PZ?!4/<B,X*Z<sBCB/dpP/!jPj79H?#12iM4l9-PA`.;j-_Hc8\B;U(kNgZAe+$B>$B.db6r)9(k^/O<@qGWoY6FZVPT@E%>*CXi$=1?m'aDcLe!ANE_r!\XP-PY_oc_juge\dIAA<&^U&Ll0>DlK)GNE1Je9h]OVSl.-0G!DTSZLjn0\EEr4?<0]+u/sNnan;[:^']+rWDp7kp?$DqK\0+Rh:1(*uNj^L^$Z,^G]Uo\-3l.#<aGoCeeEV_5AJEbA1oH]ffZ1IGK7\YHK<cf@M1S%%:UOZQNq<$@`(Sj**&l7SqCZ'/h4"OaZ@AB,=%H^Pa0pbmJ^fF8V(s>X^@XGt,KkXQjV'C-Wmi9=p4BHUAobh8&gf3uDTIjL;E2<07@pd__i5Pgk\>c39uG_l6_0).nGFfu+GIlu!(fgWTKXF).EV02Lm)ZZ?$'%$2',@1fWh!F/aZ/\J6Y7LW7#ZjmlOT3hVe61bJ(SeJ-d_s3R:^,H6cAY9Q>\q/P[;AFZWr,""`ZI7^]6lF@%<Lp%kSUqffNm&%D;V]D$g1hVJ1B]!a3bFT"84oT,Kn^]/b,m98!<aO-O]$o<_BNToJ]OVs4@:@q`t;1'RhgIsm9QBe1PCCf#J<Tb<lL.pK[>QYK2%hqtU#5j.@b2N]"N\%=adYqF`+r1IKS"A(t9Vea!MFF+!d.$Wq$rmo?g))j!2\crX,n'fJV9?AdLOqOKp<eAo#ie91G;k8WRIU@^Wf?DX"ZM&<#/Quq[4k@WfQWO.iOut13`TmI^(k'N5J=\%,s3Q*q;u3cVf"uNIHK*,NW"cQL4+CA@ENZE?ba[=<NbHJm&td"LY^%Z**4f]550]$+':63V+1=e1TXMBp>Wh!24B4~>
+endstream
+endobj
+13 0 obj
+<<
+/Contents 14 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 4017
+>>
+stream
+Gatm>CN&":')h6*5o;#S.FtLi]mW+*WKXc(RU"T!mY:rQHC*L2csnT.g`XB2SfoOTg.-<"1iDU/E_+F`cOAtF_jQQ-Y5c6f)12=tIX'$R([U+;n^%Zs_lrG#iSs;6DC(L^97/tG=;#WMP[^4*VOqIK;*c[f=VrJlRY:$bVlWb^l2(iAMu=n1g$Wc?#BK]_I/Qr6=M7TcdY\@3(;B50$Fn,T5>%=L8Z61+9$'Q1gK3b#R6>r4,L.GS"N_dWA;:>B&=st5,K\.o//e5f(\8ah,``8/_@(uQ*X#t-(]JVKUa$/#Bu"1.>W41`I+bN+1^f<\`A9/B`?<8#n:X[/R5X_Y;)Sq4-4r^r_;FD`0+$hQg\lQpmK/UPd;\SXBn00eH[O4.K>-b<]0Ur;[I:h`^d2\MC\Sq]k53@-SC9IKMn''ONMkP>GnT=LpY^cp,!7L%jSlJ)%)U(Y7@`X?pL&dVX+,j(MhMs[,/]0]oJ.4j,@C<bncJBf`t=2#bT?aL9R&!T"bfN[_PE562S5rVlq18pA]&8km+Q=$2R8H=n';M_K7:u0btg9Bmr#<mhVMPOs7"(rqqL!LY.5?O3OeX>W@uQqj6"VT^V@Mn4b%tD@YUgtjE;,'I%<>>674Jth!rV-X#[5-7/>PM021D^CBr)E)?q\De[BV@,hk.jRCBDFj`D5T/`\ChPg*D"]k,KtW[[O3<\(\["r78@eh9%oYAW#(N;F3NM]b\/5ocj>T&A#OpV3Kt4A&;mj[;ZNR?AfBOcEt=,V9f6dAPUReBM%Z`EClr,cu)iFk'A.%3)^@c)'*qb=s-1oaI$0KN/1u\l.fJ9WTM7eW"0L:g_MGC8=]>)(dahh@;ND)`CA.gpa<*#oEbd[WR9OXW%iGS]>UVR`IoorfOXp`/9PuCD(s8gO;#Y/Z*jh;.0'q<8/l>d[!^!<LCWBZ[bnI(>Ba3c7kE;;Dic6ZklB'GNKVh#HY.,UO=;maLm+7BG93Nce1+fB;3i@mnR#8Y#JWT95.a`f;VQ8U2EF1ZBeL*$14k;XjLT\5;kMj==H2W)s+eD&WS\1*22E1D@#nHV_!Pu#blaG#9K%qYfQ[V/H13O*2!9K.b.@CNAWS$JM4HS6^ui]V;B-3$j:j4IK,4A!(`D]K5VR4f5L,UBY*bsH['42^8riuTO-ogh9sK4>u>)FTZ.b&3M=`,?\2(!8c/?^,A_Pm9&=`\<-H5=h\>la@`aTZ`b9K#cr%06&4D34)OZ8OTd<i-04&-;f!Q2?g',Jj6TW0/o9Jt#D;.\VJfoNZKL%O`3."R!(7p5H2)LUsL[+pWVP^R96:2Z"*F+s5QfpAO,ss#,`blVmZFn>H3D;U=4AclR^dG_r`LQ>phM"m;Nb:t<gp_7N@%%*jlsisY(()Z%D1W\p-.CLuXmk*Y^07KlPf-/4&"d8mp,K%'dtO\c-r(gm^UFuY'O<buVs7\a;;rl$*B]p2J,T'*a.MfAY!1]jG^\t+^,V5PpSPX=q;9a$_sPMACDa@,SBVA[T@C/f=IEXV73_"fDn/`1D"lPr]D:j7&+?^iDf:.'=3jJA>eTDd?Q\+",kD'HTF`tD+!E'B"-34_i"p-":F'B09)B#7.6rk_.=A)C-e3\j%Z-](rul`(?"+OU]e7]i0<D4"L%l:a!$idW;SnUH<jq`pXUZ/`;1bgp(LiJSmgcC."hX90/4bO62shr17`X/D!oB!NaA9i[FjE=>aWL>`=fLin=gU8i01q8K$=`G"=ZE_P[Ae3%`6l6$?u,neE)b49p3RQq=FgTm9iAdL$"c]K)@%YO#qR'^4N;n>i[$_27Zu.R#*e):9a<t(6k8`$qr&Y6KuZcUZTT!cs#a`%'?lJ-3np2N5N5IOqanodFshNnrE7mG>a3OoA%)!Ib>8e3(j1)AV+K`f*l3(KM,Wepon2Ij7@j+(j:R@Cedm@>[bf+pd6'R+I=)+>"7"2:rOJ67B,Vh`B=FZ6nIFKlNq-hO`V7J8o;Crhs*jgP5KJg0%PIocNX#"&&)_.YJH)JUKRR=4K?t.=('9jdScdFdE">\INcO$<,&UQirPL=Z#uJSh1W00D)a;b[E.]PL]TDDAh-oLhm-rC46\p0Q-hp1Gp(cU/s6p(%`/]:?8D<0g.[HeZgmM-+R[pg-i`n6E'j5:u.Qu9ZD,3Pn;$C:Sr,"ei].UegC>!8\.\da$Ad.0Vjcqqs`KFDn/IT"h=&d:kB!`uVjJmZkUk$T^rEh4WGbf)?^2DLb/+9.Z1H:1?k_OR8e<]mQ[bbK@Q0MFaot'EeNWg>X&q<uR.)dNJFc*b6__&KSigbBcjMI4;;V/.a\uhHL%JF(Plt9c96paI<@R'M9bBA2N?\7@(jN%f.\bo+&V]?$eCHMr@RtQ40-=+M%]G4CVV-./3fu=0GTf6Y7bdH2OO)8VK&*:US<!,nH(r#d0Qi!YB'<r1I:TIn/$ha^$:"*[YPgr[rO+tFgIRQj?Brm0(f!Zs$cJV,W*1nM,,5&6OTT1edgQ'_:3Zkag[cD;=5ulOS)$J6i&b=I[+70VlUC?V/^?om=P44;=245r1#BtDD"ht(Z+\?Q+H`RV0HdGSG$4obd5jN[oU5Ho?O1Aj&M#"@?ni`"b=D1==`Z-td9dkUF%R+OEcK<[8mM^B]H'`S=*KaGlZj'rIPeiPu)T0o6m039Z+`G;2HF=5]j%[oV2uK0!!q!]jH$di>#N*CQZOn,l"p[IrWjC&^GH0KK0GD/26=1t#G#7r2?qQ(D5`\3pf4X<fq7k)'*E*cPh^uY4N\loQ,N3>R7TlIja1^,eE$@cnP_=,(;,',1@rD?r7r/!?msff\e&)pAmCV+g^-?6r4enp&h)3Xc&7A[ZMH[K8HP!sQ/J->Re$Q[MZmZ\YCimUsY`)<tHgNk4!b%Uf4;>7$39jr+cD>Ce"`pQqP/DRRPdqf,XsmIqWtt9U4;uXLMb'f#)Ncb`]gU>9D/I=4)G?9kgnFEbia@\O>MFV'cA0TWH\Gft-`Y".7Ti57USLcPN*m5sW?)73OI129fRJMDi$9A^!Bb`HcH=NU=bTp<SoCFYdjbiYKrN2$q0CM_:Kpa=k`CFFF/HS$q`@MiNe>&k5<XoLY[1a"]r#L<[D@s+F[N<!;P`aDAuC>Wc,ZO2Ne2lRX6pgK[^g55;iOt7ID+!3%DA[a5qg\'E26F%QNgJgpRg3V=ef2U(G%(/?!F;nPA8[iY`tL,.bEj@TZ5S0FY;FO[0BI:Eg8Qj^N:MD?+$OJ.->W$)S'eo;$1glYL+s@j8,n-aWI-&TkRiG3i<!2I"):;Ik`GXVr+Ujdto3'nAc'S.4O,XC$0AIDAsZA?FMrS=.dkU,E9>W]$!?,!L,I*%eD)!;X<1^Y>$s&[8V[35nZ\=hTWt*"\QFVHbXf:>M[Ne[bmLFS(>=oh[2rgbIWG$XgK@JhRU0oW!t""D>jKB.d#KT0t\6EmAT9-/2Xbp%3`lIb+rGd7T>9rSK:U+PT*eEM`UJ:MS(&l>>'/.'@^uR2JUsteM]nuf6HX@,PIJLYP)_U<$nZ:7Xe97#f0+/C1Vcgd?j80nVDCVNAfC4LA*Mcb/T4,e6C+dWS%/lQ]l>ol2kRg&N?,]Dgo"pfF>1dC,k79LqbBi^X5&9VrZf-SfbI/Sm9;!1Q3P"Q+9g52)<uf@-IFQ8U_^W4M%>ZJg/KbOr@0d+`d3L'@u\JhJJ5rD9nPh\o9]T[7WA2k&.R3U=ge$*)uH(')6$,?KS,f[25u-k6R.I1c@q;?Ud1-MIVkHW%;iWC/"[SbZoVa9dql"U1[bdmSl)Q*2g&]f^tJO0iN/,,8t<HGBAqn@52C!I9eiW\'@&p)'h%!E!&]M"FdA^HsE0)'65!KPH-G*kfK[#1"i-Eqdkg<+,M38pQt`nab?>#(%5YCBAqBDpL^Z_L(D96\%N8jpE[1+;I><Pi,IO;j5*d__^95+6e(uJ1]b*@S+u0HrmT`IreVVTl%&P[J#]cOcH\WTLr.eBgDZn')_QL)8O/ct\1>[>]=Be\3-lfc_UDi9::.?3`\.6$No!Hk~>
+endstream
+endobj
+15 0 obj
+<<
+/Contents 16 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+16 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2180
+>>
+stream
+Gasap9lJcG&A@g>&:8F6N[!c;C/4^1(?d[4ejj(\M/aD(U-_K/+MWB_OKpIKnKnO13jM<%]Qs,2Og>T`h#/iE`]gKWobYnu`7B-k-UGW#?eOW8RtiqMHo$\4XG@5/niR;)(p:(Q?Xk6DmM,m/>;qN4+J\V:j!r,abL$3T*F%;.m3YSKr/3G5,V',SCGo9l$.]D-R'aPAKOKJ38d'(cqOXhhUfdW4cZAWPd3Kc\j@.)Aq>Y%c%lFkq$MF6g`-=hFOnOZa?@4\X>K]L?j:u;0WqZW25`&5AP!$\kl[L:d7)-XVIAR\!(@63[Hf2icU"5OoX\h1-!12R+;@n!RU27eTm_fE0ea>>8)RY3*[;(2JlVc>%/(eIm0lAj1B#loL=f2`&@9kHgGqU)hp/I>Fl6-<P"aQP*ED2u@V.d*8AdqL,>LdDq=+Ykqnrl3FW2@R\KB%W]C<B0&)^ai5i\,H'eZsBhi'h?P;;j7#Y@i]87[D1@;_-*DN^Y7@=nZa$7$+hk`r3=;bb5"n'0CD'lf#?PoX)X`d8p%J0#`Bkr/+6*ZBIG=k/)EJh6JR<MW[VRk>XJ25DXPhXGRgP*^*SHAd>Y@^(@$)!m"oW;6F'gE%_q]]b=1pkEmth^E7jZ7]c-R<_Xs6LaMCa]!]rdNCWs8K[GVJ%-/O97B:+'26*Xk,f:PV.MUHB.)E/dRr8/1eU&!WN6Jl=kcI6]n9Mf"3!Z!k.#ZA!MVZEHJ4h4.[[0e^W&J09l<hDu7Dr8aDkVkR(O4fgb4_(USSD"bpLk6';6/%^Zs?>4D]$3OO'R`I:G&l/U7@Lc3okTS;ujYU;[rr2+SqC[Xcf5UaG!fU3+#Q4k*R_1?ismBii6:B""Ree_l"?JJ"BFIQdkUUj@N3:0CgQ@L/6]3c:]X5ZW40p6j[k+K_2CuWtNX\EhE[$.Hnag+HUf(S9[9IJAo81!!/=g:-5[O1K5KQC4VSe0-&n3*9kd8)CpoGd\5nc\9%f!8-2etS`j&_ETs,m@]O7\gJV]`ndEqWASq(rGKD@#:05C\SN\lIORfU]P8>rKT#(3^fI+Iq3eCnb1nH9_HB8_G6"WAS,K=g*5/bM*C?Xp,]rX@Q.tSiE.kS\^4=iZ;p>c+\:Ubg\rVZThdr0dg)27Q6\,fDUEA$<T&/H^L+]Unt#s23f>nR6EUm=lgYt5%7^hsj>#hX?<k]sM1,'A4]R_<XU;^j(6F5(pKSqV+u#%>Bt4?EoH%&rQ<3:@>#YY"`##Acl,3Yp:emlZ5bG,Y@qW77@p'F]h]k@WgXB!pkDiTB>t;?$@dldr15J,NJVIK+<aiA[E:6b-lQM/ipDkU75_#s.rPb,#p/3WSgQ7&)?0PI)1h5\t!`8G@SU'4u6G:jH6-a@7(L^1.7RIL=gY1Mor<4p6Bq.k3Pr5=;XWeJWNM1GN2^Sm&&qW?Bd57p->".(m<a5D'*rC"#UC?*>4M6pNn4O)Gf0%Tibt!"Hi+SE!&0T!\>)kWc"P];:"I"VkWXk!ti%468^?aO]Gd@\`.SNFd\G7P!cK>Gk'<btnh(W-6Va0f/:&"3FfZ@o&ZBRLc](&a!NegMb5Ui>Z-,N$R"7dWX%R'_;Rlm+>>0mT>KtE'\WLcIKnM:Doh$B*2sDneJf4ML<;,f@oV$@^dS#\"h$tm?BTcQM"Wu@W=DY\-OGdm*I%ka,N"iC7/OQpJKlHI1WUALjM)NSgj6+PkmdT6r-u@J.UcE"PgGT8*$&ZSE^U?k)2pO($(+.hkOL==*BbCjiM;_q^"cfo<ZB]7?k&$&**MFUfTU0m@)??B4n][\8qT$8h)+#$.u@+G6?=Qqq*ci6;3A[Kah_^rUsKKiuj4\X&4JH<-*GB7ILA4GAo"IS22D>616s'nFa[4UM%$T<Q'77(2h7Jd7fZ8SboRZZV*_,Vcf-(]"sKU:&.P@\U?Vt\0LSY_DJju0DW4iKuR.-JN&@>kqI8!#IV'%dt\p9nkgJ?!q&g@L<(,E+KLB*h3iNKZTF$fXJ%=0B,-sDemg6V=(3Y(eiL^#>2Y]T*'MS8+j*mFC1P3.lW,r><\28WfXNk8NNmR5I@=H5k8,N"r1MJNqVj/>;\)DcO[KYh'7":gk<(CM%-mjO!qK4U']F(UX`UC\+OPn*?kdrb.kqtJ:9V`5OYH+-)rR\TDE<mpT3ORaqA6:kcT#k:k!."B%p]~>
+endstream
+endobj
+17 0 obj
+<<
+>>
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000134 00000 n 
+0000000200 00000 n 
+0000000399 00000 n 
+0000008995 00000 n 
+0000009057 00000 n 
+0000009164 00000 n 
+0000009276 00000 n 
+0000009381 00000 n 
+0000009497 00000 n 
+0000009698 00000 n 
+0000013517 00000 n 
+0000013718 00000 n 
+0000017828 00000 n 
+0000018029 00000 n 
+0000020302 00000 n 
+trailer
+<<
+/Size 18
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+20324
+%%EOF
